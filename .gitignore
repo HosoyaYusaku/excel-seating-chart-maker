@@ -1,0 +1,24 @@
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Office lock files
+~$*.xls*
+~$*.doc*
+~$*.ppt*
+
+# VBA / Excel cache
+*.exd
+*.tmp
+*.bak
+
+# Editors
+.vscode/
+.idea/
+*.user
+*.suo
+
+# misc
+*.log
+*.zip
